@@ -1,13 +1,42 @@
-# DRF Media Fayllarni Yuklash va Validatsiya Servisi — Ro‘zimboyev Feruzbek Dilmurod o‘g‘li
+# DRF Media va Hujjatlar Yuklash/Validatsiya Servisi — Ro‘zimboyev Feruzbek Dilmurod o‘g‘li
 
-- **O'quvchi:** Ro‘zimboyev Feruzbek Dilmurod o‘g‘li (1004-guruh, 10-sinf)
-- **Mavzu (axvhub.uz/10-sinf-python):** I-bob · DRF — Statik va media fayllar bilan ishlash
-- **Loyiha turi:** DYNAMIC
+> **Al-Xorazmiy Vorislari • 10-sinf (1004-guruh) Choraklik Loyiha**
 
-## Tavsif
-Django REST Framework da FileField va ImageField yordamida hujjat yuklash, kengaytma hamda hajm (5 MB) validatsiyasi.
+- **Muallif (O'quvchi):** Ro‘zimboyev Feruzbek Dilmurod o‘g‘li
+- **Yo'nalish:** Advanced Python Back-end va Prompt Engineering (`axvhub.uz/10-sinf-python`)
+- **Mavzu:** I-bob · DRF — Statik va media fayllar bilan ishlash
+- **Loyiha turi:** `DYNAMIC`
 
-## Ishga tushirish
+## Loyiha tavsifi
+FileField va MultiPartParser yordamida sertifikat va loyiha hujjatlarini yuklash, format/hajm validatsiyasi va xavfsiz media tarqatish API.
+
+## Fayllar tuzilmasi
+- `.env.example`
+- `.gitignore`
+- `Dockerfile`
+- `api/__init__.py`
+- `api/models.py`
+- `api/permissions.py`
+- `api/serializers.py`
+- `api/urls.py`
+- `api/views.py`
+- `config/__init__.py`
+- `config/settings.py`
+- `config/urls.py`
+- `docker-compose.yml`
+- `manage.py`
+- `requirements.txt`
+- `static/index.html`
+- `tests/test_api.py`
+
+## Ishga tushirish (Lokal)
 ```bash
+python -m venv .venv
+source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+```
+
+## Docker orqali ishga tushirish
+```bash
+docker compose up --build
 ```
